@@ -1,6 +1,6 @@
 Temperature
 
-A simple conversion routine for converting temperatures from ...
+A simple routine for converting temperatures from ...
 
     1 Fahrenheit
     2 Celcius
